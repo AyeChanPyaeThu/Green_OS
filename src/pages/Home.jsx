@@ -29,7 +29,7 @@ export default function Home() {
   return (
     <div
       id="top"
-      className=" bg-white/2.5 border border-white/50 backdrop-blur-sm shadow-[inset_0_1px_0px_rgba(255,255,255,0.75),0_0_9px_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.15)]  mx-6 px-14 py-6 mb-2 rounded-2xl"
+      className="bg-white/2.5 border border-white/50 backdrop-blur-sm shadow-[inset_0_1px_0px_rgba(255,255,255,0.75),0_0_9px_rgba(0,0,0,0.2),0_3px_8px_rgba(0,0,0,0.15)] mx-2 sm:mx-4 lg:mx-6 px-3 sm:px-6 lg:px-14 py-4 sm:py-6 mb-2 rounded-2xl"
     >
       {/* swipe slides  */}
       <section>
@@ -48,9 +48,9 @@ export default function Home() {
           className="mySwiper mb-16"
         >
           <SwiperSlide>
-            <article className="mx-15  grid md:grid-cols-2 gap-1 items-center mb-20 mt-5">
+            <article className="mx-2 sm:mx-8 lg:mx-15 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 items-center mb-12 md:mb-20 mt-3 md:mt-5">
               <div>
-                <h1 className="text-5xl font-extrabold text-white leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                   From farm to <br /> your kitchen
                 </h1>
                 <p className="mt-6 mb-10 text-white max-w-md">
@@ -73,16 +73,16 @@ export default function Home() {
                 <img
                   src="src/assets/market1.jfif"
                   alt="Vegetables"
-                  className="rounded-3xl shadow-xl border border-green-800 w-full h-full object-cover"
+                  className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
               </div>
             </article>
           </SwiperSlide>
 
           <SwiperSlide>
-            <article className="mx-15  grid md:grid-cols-2 gap-1 items-center mb-20 mt-5">
+            <article className="mx-2 sm:mx-8 lg:mx-15 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 items-center mb-12 md:mb-20 mt-3 md:mt-5">
               <div>
-                <h1 className="text-5xl font-extrabold text-white leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                   From farm to <br /> your kitchen
                 </h1>
                 <p className="mt-6 mb-10 text-white max-w-md">
@@ -105,16 +105,16 @@ export default function Home() {
                 <img
                   src="src/assets/market1.jfif"
                   alt="Vegetables"
-                  className="rounded-3xl shadow-xl border border-green-800 w-full h-full object-cover"
+                  className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
               </div>
             </article>
           </SwiperSlide>
 
           <SwiperSlide>
-            <article className="mx-15  grid md:grid-cols-2 gap-1 items-center mb-20 mt-5">
+            <article className="mx-2 sm:mx-8 lg:mx-15 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 items-center mb-12 md:mb-20 mt-3 md:mt-5">
               <div>
-                <h1 className="text-5xl font-extrabold text-white leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                   From farm to <br /> your kitchen
                 </h1>
                 <p className="mt-6 mb-10 text-white max-w-md">
@@ -137,16 +137,16 @@ export default function Home() {
                 <img
                   src="src/assets/market1.jfif"
                   alt="Vegetables"
-                  className="rounded-3xl shadow-xl border border-green-800 w-full h-full object-cover"
+                  className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
               </div>
             </article>
           </SwiperSlide>
 
           <SwiperSlide>
-            <article className="mx-15  grid md:grid-cols-2 gap-1 items-center mb-20 mt-5">
+            <article className="mx-2 sm:mx-8 lg:mx-15 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 items-center mb-12 md:mb-20 mt-3 md:mt-5">
               <div>
-                <h1 className="text-5xl font-extrabold text-white leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                   From farm to <br /> your kitchen
                 </h1>
                 <p className="mt-6 mb-10 text-white max-w-md">
@@ -169,16 +169,16 @@ export default function Home() {
                 <img
                   src="src/assets/market1.jfif"
                   alt="Vegetables"
-                  className="rounded-3xl shadow-xl border border-green-800 w-full h-full object-cover"
+                  className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
               </div>
             </article>
           </SwiperSlide>
 
           <SwiperSlide>
-            <article className="mx-15  grid md:grid-cols-2 gap-1 items-center mb-20 mt-5">
+            <article className="mx-2 sm:mx-8 lg:mx-15 grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-8 items-center mb-12 md:mb-20 mt-3 md:mt-5">
               <div>
-                <h1 className="text-5xl font-extrabold text-white leading-tight">
+                <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
                   From farm to <br /> your kitchen
                 </h1>
                 <p className="mt-6 mb-10 text-white max-w-md">
@@ -201,7 +201,7 @@ export default function Home() {
                 <img
                   src="src/assets/market1.jfif"
                   alt="Vegetables"
-                  className="rounded-3xl shadow-xl border border-green-800 w-full h-full object-cover"
+                  className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
               </div>
             </article>
@@ -211,13 +211,13 @@ export default function Home() {
 
       {/* /* Products */}
       <div className="mb-8">
-        <h1 className="mb-2 mon-exbold text-4xl text-white text-center">
+        <h1 className="mb-2 mon-exbold text-3xl sm:text-4xl text-white text-center">
           Top Choices
         </h1>
         <div className="border-b-2 border-b-white/40 mb-8"></div>
-        <h1 className="mb-8 mon-exbold text-4xl text-white">Fruits</h1>
-        <div className="flex justify-between items-center mb-12">
-          <div className="basis-11/12 grid md:grid-cols-4 gap-6">
+        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">Fruits</h1>
+        <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] items-center gap-3 mb-10 sm:mb-12">
+          <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {fruits.length <= 4 ? (
               <>
                 {fruits.map((p) => (
@@ -271,7 +271,7 @@ export default function Home() {
               </>
             )}
           </div>
-          <HashLink smooth to={"/product-page#fruits"}>
+          <HashLink smooth to={"/product-page#fruits"} className="justify-self-center md:justify-self-auto">
             <MdKeyboardDoubleArrowRight
               className="basis-1/12inline-block ml-2 text-white"
               size={34}
@@ -279,9 +279,9 @@ export default function Home() {
           </HashLink>
         </div>
 
-        <h1 className="mb-8 mon-exbold text-4xl text-white">Vegetables</h1>
-        <div className="flex justify-between items-center ">
-          <div className="basis-11/12 grid md:grid-cols-4 gap-6">
+        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">Vegetables</h1>
+        <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
+          <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {vegetables.length <= 4 ? (
               <>
                 {vegetables.map((p) => (
@@ -334,7 +334,7 @@ export default function Home() {
               </>
             )}
           </div>
-          <HashLink smooth to={"/product-page#vegetables"}>
+          <HashLink smooth to={"/product-page#vegetables"} className="justify-self-center md:justify-self-auto">
             <MdKeyboardDoubleArrowRight
               className="basis-1/12inline-block ml-2 text-white"
               size={34}

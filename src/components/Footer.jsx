@@ -9,9 +9,9 @@ import { HashLink } from "react-router-hash-link";
 
 export default function Footer() {
   return (
-    <div className="bottom-0 left-0 w-full text-white py-4 px-10">
+    <div className="bottom-0 left-0 w-full text-white py-4 px-3 sm:px-6 lg:px-10">
       <HashLink smooth to="/about-us#contact">
-        <div className="flex justify-center items-center space-x-4 text-lg mb-2">
+        <div className="flex justify-center items-center gap-4 sm:gap-6 text-lg mb-2">
           <FaFacebook className="cursor-pointer" />
           <FaTiktok className="cursor-pointer" />
           <TiSocialTwitter className="cursor-pointer" size={28} />
@@ -21,7 +21,7 @@ export default function Footer() {
         </div>
       </HashLink>
 
-      <footer className="text-center text-lg text-green-700 font-semibold">
+      <footer className="text-center text-sm sm:text-lg text-green-700 font-semibold">
         © 2026 GreenFarm Organic Shop
       </footer>
     </div>
