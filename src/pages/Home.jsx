@@ -71,7 +71,7 @@ export default function Home() {
 
               <div className="">
                 <img
-                  src="src/assets/market1.jfif"
+                  src="/assets/market1.jfif"
                   alt="Vegetables"
                   className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
@@ -103,7 +103,7 @@ export default function Home() {
 
               <div className="">
                 <img
-                  src="src/assets/market1.jfif"
+                  src="/assets/market1.jfif"
                   alt="Vegetables"
                   className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
@@ -135,7 +135,7 @@ export default function Home() {
 
               <div className="">
                 <img
-                  src="src/assets/market1.jfif"
+                  src="/assets/market1.jfif"
                   alt="Vegetables"
                   className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
@@ -167,7 +167,7 @@ export default function Home() {
 
               <div className="">
                 <img
-                  src="src/assets/market1.jfif"
+                  src="/assets/market1.jfif"
                   alt="Vegetables"
                   className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
@@ -199,7 +199,7 @@ export default function Home() {
 
               <div className="">
                 <img
-                  src="src/assets/market1.jfif"
+                  src="/assets/market1.jfif"
                   alt="Vegetables"
                   className="rounded-3xl shadow-xl border border-green-800 w-full aspect-[4/3] object-cover"
                 />
@@ -215,7 +215,9 @@ export default function Home() {
           Top Choices
         </h1>
         <div className="border-b-2 border-b-white/40 mb-8"></div>
-        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">Fruits</h1>
+        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">
+          Fruits
+        </h1>
         <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] items-center gap-3 mb-10 sm:mb-12">
           <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {fruits.length <= 4 ? (
@@ -271,7 +273,11 @@ export default function Home() {
               </>
             )}
           </div>
-          <HashLink smooth to={"/product-page#fruits"} className="justify-self-center md:justify-self-auto">
+          <HashLink
+            smooth
+            to={"/product-page#fruits"}
+            className="justify-self-center md:justify-self-auto"
+          >
             <MdKeyboardDoubleArrowRight
               className="basis-1/12inline-block ml-2 text-white"
               size={34}
@@ -279,7 +285,9 @@ export default function Home() {
           </HashLink>
         </div>
 
-        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">Vegetables</h1>
+        <h1 className="mb-5 sm:mb-8 mon-exbold text-3xl sm:text-4xl text-white">
+          Vegetables
+        </h1>
         <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_auto] items-center gap-3">
           <div className="grid grid-cols-1 min-[420px]:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {vegetables.length <= 4 ? (
@@ -334,7 +342,11 @@ export default function Home() {
               </>
             )}
           </div>
-          <HashLink smooth to={"/product-page#vegetables"} className="justify-self-center md:justify-self-auto">
+          <HashLink
+            smooth
+            to={"/product-page#vegetables"}
+            className="justify-self-center md:justify-self-auto"
+          >
             <MdKeyboardDoubleArrowRight
               className="basis-1/12inline-block ml-2 text-white"
               size={34}

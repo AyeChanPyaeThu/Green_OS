@@ -3,7 +3,7 @@ const carts = [
     id: 1,
     name: "Organic Apples",
     quantity: 3,
-    img: "/src/assets/apple.jfif",
+    img: "/assets/apple.jfif",
     price: 5,
   },
 ];
